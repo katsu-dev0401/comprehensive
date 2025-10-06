@@ -1,0 +1,26 @@
+// package com.example.backend;
+
+// import org.springframework.boot.SpringApplication;
+// import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+// @SpringBootApplication
+// public class BackendApplication {
+
+// 	public static void main(String[] args) {
+// 		SpringApplication.run(BackendApplication.class, args);
+// 	}
+
+// }
+package com.example.backend;
+
+import org.mybatis.spring.annotation.MapperScan;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@MapperScan("com.example.backend.mapper")
+@SpringBootApplication
+public class BackendApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(BackendApplication.class, args);
+    }
+}
